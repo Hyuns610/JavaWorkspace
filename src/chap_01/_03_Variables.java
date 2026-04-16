@@ -25,5 +25,13 @@ public class _03_Variables {
     long l = 1000000000000L;
     l = 1_000_000_000_000L;
     System.out.println(l);
+
+    System.out.printf("원주율 : %.2f\n", d);
+
+    String rs = String.format("%s", name);
+    System.out.println(rs);
+
+    String rs2 = "안녕하세요. 저는 %s입니다.".formatted(name);
+    System.out.println(rs2);
   }
 }
